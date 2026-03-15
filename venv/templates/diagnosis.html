@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Write Diagnosis</h2>
+
+    <form action="/add_record" method="POST">
+        <label>Patient ID:</label>
+        <input type="text" name="patient_id" value="{{ patient_id }}" readonly><br><br>
+
+        <textarea name="diagnosis" placeholder="Enter Diagnosis" required></textarea><br><br>
+        <textarea name="notes" placeholder="Additional Notes"></textarea><br><br>
+
+        <button type="submit">Save Diagnosis</button>
+    </form>
+
+    <br>
+    <a href="/doctor">Back</a>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Doctor Dashboard</h2>
+    <a href="/logout">Logout</a>
+    <hr>
+
+    <h3>Your Appointments</h3>
+
+    {% if appointments %}
+    <table border="1" cellpadding="6">
+        <tr>
+            <th>Appointment ID</th>
+            <th>Patient ID</th>
+            <th>Patient Name</th>
+            <th>Date & Time</th>
+            <th>Status</th>
+            <th>Action</th>
+        </tr>
+
+        {% for appt in appointments %}
+        <tr>
+            <td>{{ appt[0] }}</td>
+            <td>{{ appt[1] }}</td>
+            <td>{{ appt[2] }}</td>
+            <td>{{ appt[3] }}</td>
+            <td>{{ appt[4] }}</td>
+            <td>
+                <a href="/write/{{ appt[1] }}">Write Diagnosis</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+        <p>No Appointments Found</p>
+    {% endif %}
+</body>
+</html>
