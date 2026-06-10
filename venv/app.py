@@ -9,7 +9,7 @@ app.secret_key = "hospital_secret_key"
 db = mysql.connector.connect(
     host="localhost",
     user="root",
-    password="Charan@2006", 
+    password="********", 
     database="clinicManagementSystem"
 )
 
